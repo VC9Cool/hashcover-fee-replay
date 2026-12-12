@@ -1,0 +1,45 @@
+noncoinbase tx / inputs / old / turns / same block / total old turn IWU
+73432 166875 87814 30328 23387 8219889
+input weights [(269, 45), (270, 6815), (271, 15562), (272, 7906)]
+new stock 62043 2679695140238
+key / extra WU for all turns / max adoption at T
+k1 2303927 7.812747539310056
+key / extra WU for all turns / max adoption at T
+P 5397383 3.3349495486979523
+key / extra WU for all turns / max adoption at T
+H 8399855 2.1428941332915867
+key / extra WU for all turns / max adoption at T
+D1 17528583 1.0268941876248638
+key / extra WU for all turns / max adoption at T
+S 176113695 0.10220670232374603
+0 P lightest 2965 20.09358 3116 9046.88138 3117
+0 P heaviest 2966 20.09563 3117 7185.92752 3118
+0 H lightest 2967 20.02181 3116 8887.787 3117
+0 H heaviest 2968 20.0237 3117 7059.56265 3118
+1 P lightest 2949 20.03305 3099 18115.50779 3100
+1 P heaviest 2950 20.03651 3100 12465.21429 3101
+1 H lightest 2952 20.09888 3099 17796.919 3100
+1 H heaviest 2953 20.10216 3100 12246.0 3101
+fanout 591 tx 591 inputs 21840 kept outputs
+k1 increment WU -2203 over 400k 0
+P increment WU 58079 over 400k 0
+H increment WU 116588 over 400k 0
+D1 increment WU 294479 over 400k 0
+S increment WU 3384818 over 400k 0
+merge 557 tx 39512 inputs 557 kept outputs
+k1 increment WU -1628464 over 400k 0
+P increment WU 2401760 over 400k 0
+H increment WU 6313448 over 400k 2
+D1 increment WU 18206560 over 400k 14
+S increment WU 224814808 over 400k 145
+observed total child fee 5297998
+S fee/vB ceiling rank 2949 213/790 0.26962025316455696
+S fee/vB ceiling rank 2950 429/1592 0.2694723618090452
+S fee/vB ceiling rank 2953 429/1592 0.2694723618090452
+S fee/vB ceiling rank 3099 423/1580 0.26772151898734176
+S fee/vB ceiling rank 3100 423/1580 0.26772151898734176
+S fee/vB ceiling rank 3101 423/1580 0.26772151898734176
+candidate parents also candidates 25615
+mandatory at or below low 3128 [-163290, 17444222, 17134550]
+possible above high 2949 [876124, 17476045, 17184094]
+critical events inclusive 23
